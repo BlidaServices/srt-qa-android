@@ -264,7 +264,7 @@ $srt
         mgr.notify((System.currentTimeMillis() % 100000).toInt(), notif)
     }
 
-    private fun fail(msg: String): Result {
+    private suspend fun fail(msg: String): Result {
         setProgress(workDataOf("msg" to msg))
         notify("SRT QA فشل", msg)
         return Result.failure(workDataOf("msg" to msg))
